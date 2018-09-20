@@ -21,3 +21,6 @@ An opportunity has four attributes: <strong> date, opportunity type, status, est
 DB schema is made up by three tables: the customer master data table **Customer**, the opportunity master data table **Opportunity** and the **CustomerOpportunity** table containing the list all opportunity created by the sales rep for his owns customers
 
 ![](https://github.com/RenatoEone/UMLDiagrams/blob/master/uml_scp_opportunity_management/db_scp_opp_mngmt.PNG)
+
+## 3 - Software Architecture
+
