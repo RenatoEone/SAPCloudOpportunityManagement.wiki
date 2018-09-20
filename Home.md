@@ -15,3 +15,8 @@ An opportunity has four attributes: <strong> date, opportunity type, status, est
 <br>**Opportinity Type:** must be choosed by the user from a predefined list when the a new opportunity is created. This list is stored in the opportunity master data table.
 <br>**Status:** there are three different status for an opportunity, *open, win and lost.*When an opportunity is created the status is *open* afterwards user can change this status.
 <br>**Estimated Value:** is the estimated value of the revenue.
+
+##2 - Data Base Schema
+
+DB schema is made up by three tables: the customer master data table **Customer**, opportunity master data table **Opportunity** and list all opportunity create by the sales rep.
+![](https://github.com/RenatoEone/UMLDiagrams/blob/master/uml_scp_opportunity_management/db_scp_opp_mngmt.PNG)
