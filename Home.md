@@ -7,7 +7,7 @@ In the Opportunity Management App a Sales Rep can create a sales opportunity for
 
 ![](https://github.com/RenatoEone/UMLDiagrams/blob/master/uml_scp_opportunity_management/UseCaseDiagram.PNG)
 
-The user browses the customers list and selects one of them by clicking on it. In right panel of the application the customer details and all his opportunity will appear. Here the user can create a new opportunity by clicking on the button <strong> New Opportunity </strong> or modify some attributes (opportunity status and estimated value) of an existing opportunity by clickin on it in the opportunities list.
+The user browses the customers list and selects one of them by clicking on it. In right panel of the application the customer details and all his opportunity will appear. Here the user can create a new opportunity by clicking on the button <strong> New Opportunity </strong> or modify some attributes (opportunity status and estimated value) of an existing opportunity by clicking on it in the opportunities list.
 
 An opportunity has four attributes: <strong> date, opportunity type, status, estimated value </strong>
 
