@@ -12,4 +12,4 @@ The user browses the customers list and selects one of them by clicking on it. I
 An opportunity has four attributes: <strong> date, type, status, estimated value </strong>
 
 <strong>date:</strong> is set by the Javascript sapui5 app when a new opportunity is created. This date can not be changed.
-<strong>type:</strong> must be choosed by the user from a predefined list when the a new opportunity is created. This list is stored in the opportunity master data table. 
+<br><strong>type:</strong> must be choosed by the user from a predefined list when the a new opportunity is created. This list is stored in the opportunity master data table. 
