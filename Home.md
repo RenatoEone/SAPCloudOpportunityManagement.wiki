@@ -5,4 +5,4 @@
 ## 1 - Opportunity Management App: Overview
 In the Opportunity Management App a Sales Rep can create sales opportunity for a customer by setting the type of opportunity and the expected revenue.
 
-![Use Case Diagram](UMLDiagrams/uml_scp_opportunity_management/UseCaseDiagram.PNG     )
+![](https://github.com/RenatoEone/UMLDiagrams/blob/master/uml_scp_opportunity_management/UseCaseDiagram.PNG)
