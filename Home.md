@@ -26,7 +26,7 @@ DB schema is made up by three tables: the customer master data table **Customer*
 
 Software Architecture is made up of two principal component: JPA  and Apache Olingo.
 
-## JPA 
+#### JPA 
 
 In this projects is used the Eclipselink implementation of JPA to store data into the data base. For each table of the data base JPA creates an Entity, which is a class containing as attributes the fields of the table. The name of the class is the same of the data base table.
 For each JPA entity has been created an EntiytCRUD Class (i.e. CustomerCRUD, OpportunityCRUD, CustomerOpportunityCRUD) that implements CRUD operations using JPA libraries.
@@ -34,3 +34,7 @@ For each JPA entity has been created an EntiytCRUD Class (i.e. CustomerCRUD, Opp
 ![](https://github.com/RenatoEone/UMLDiagrams/blob/master/uml_scp_opportunity_management/persisent_architecture_scp_opp_mngmt.PNG)
 
 The Java Class DBConnection creates the connection to the DB aftewards the EntityCRUD class can access to all DB operations via JPA libraries.
+
+#### Apache Olingo
+
+Odata Web Services are implemented with Apache Olingo with three classes: CollectionProcessor for processing entity set requests, EntityProcessor for processing single entity requests oftypes GET, UPDATE, POST and EdmProcessor for metadata requests
