@@ -12,13 +12,13 @@ The user browses the customers list and selects one of them by clicking on it. I
 An opportunity has four attributes: <strong> date, opportunity type, status, estimated value </strong>
 
 **Date:** is set by the Javascript sapui5 app when a new opportunity is created and it can not be changed.
-<br>**Opportinity Type:** must be choosed by the user from a predefined list when the a new opportunity is created. This list is stored in the opportunity master data table.
+<br>**Opportinity Type:** must be choosed by the user from a predefined list when a new opportunity is created. This list is stored in the opportunity master data table.
 <br>**Status:** there are three different status for an opportunity, *open, win and lost.*When an opportunity is created the status is *open* afterwards user can change this status.
 <br>**Estimated Value:** is the estimated value of the revenue.
 
 ## 2 - Data Base Schema
 
-DB schema is made up by three tables: the customer master data table **Customer**, the opportunity master data table **Opportunity** and the **CustomerOpportunity** table containing the list all opportunity created by the sales rep for his owns customers
+DB schema is made up by three tables: the customer master data table **Customer**, the opportunity master data table **Opportunity** and the **CustomerOpportunity** table containing the list all opportunities created by the sales rep for his owns customers
 
 ![](https://github.com/RenatoEone/UMLDiagrams/blob/master/uml_scp_opportunity_management/db_scp_opp_mngmt.PNG)
 
@@ -26,8 +26,11 @@ DB schema is made up by three tables: the customer master data table **Customer*
 
 Software Architecture is made up of two principal component: JPA  and Apache Olingo.
 
+## JPA 
+
 In this projects is used the Eclipselink implementation of JPA to store data into the data base. For each table of the data base JPA creates an Entity, which is a class containing as attributes the fields of the table. The name of the class is the same of the data base table.
 For each JPA entity has been created an EntiytCRUD Class (i.e. CustomerCRUD, OpportunityCRUD, CustomerOpportunityCRUD) that implements CRUD operations using JPA libraries.
 
 ![](https://github.com/RenatoEone/UMLDiagrams/blob/master/uml_scp_opportunity_management/persisent_architecture_scp_opp_mngmt.PNG)
 
+The Java Class DBConnection creates the connection to the DB aftewards the EntityCRUD class can access to all DB operations via JPA libraries.
