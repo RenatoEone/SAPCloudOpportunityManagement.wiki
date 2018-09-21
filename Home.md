@@ -37,4 +37,4 @@ The Java Class DBConnection creates the connection to the DB aftewards the Entit
 
 #### Apache Olingo
 
-Odata Web Services are implemented with Apache Olingo with three classes: CollectionProcessor for processing entity set requests, EntityProcessor for processing single entity requests oftypes GET, UPDATE, POST and EdmProcessor for metadata requests
+Odata Web Services are implemented with Apache Olingo with three classes: CollectionProcessor for processing entity sets requests, EntityProcessor for processing single entity requests of types GET, UPDATE, POST and EdmProcessor for metadata requests
