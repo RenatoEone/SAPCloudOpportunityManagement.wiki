@@ -41,4 +41,4 @@ Odata Web Services are implemented with Apache Olingo by three classes: Collecti
 
 ![](https://github.com/RenatoEone/UMLDiagrams/blob/master/uml_scp_opportunity_management/olingo_jpa_architecture_scp_opp_mngmt.PNG)
 
-CollectionProcessor and EntityProcessor classes use EntityCRUD classes to get or store data into db
+CollectionProcessor and EntityProcessor classes use EntityCRUD classes to get or store data into the db; EdmProcessor is a service descriptor and does not use JPA to access the db.
