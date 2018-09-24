@@ -75,7 +75,7 @@ The line
 ServiceMetadata edm = odata.createServiceMetadata(new OppMngmtEdmProvider(), new ArrayList<EdmxReference>());
 ```
 
-create the service and the metadata response
+creates the service and the metadata response
 
 and the lines
 
