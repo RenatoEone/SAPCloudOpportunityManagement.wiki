@@ -75,13 +75,13 @@ The line
 ServiceMetadata edm = odata.createServiceMetadata(new OppMngmtEdmProvider(), new ArrayList<EdmxReference>());
 ```
 
-Create the service and the metadata response
+create the service and the metadata response
 
-the lines
+and the lines
 
 ```
 handler.register(new OppMngmtCollectionProcessor());
 handler.register(new OppMngmtEntityProcessor());
 ```
 
-Register the entity set (Collection Processor) and the entity response. In the servlet you do not have to do anything else.
+register the entity set (Collection Processor) and the entity response. In the servlet you do not have to do anything else.
