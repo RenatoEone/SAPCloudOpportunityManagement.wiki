@@ -45,4 +45,24 @@ CollectionProcessor and EntityProcessor classes use EntityCRUD classes to get or
 
 #### Servlet Implementation
 
-Servlet impletantation is very simple and most of the code shuold be taken for granted
+Servlet impletantation is very simple and most of the code shuold be taken for granted. Only the method **service** is implementend in the servlet
+
+`
+protected void service(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {
+		
+		 try {
+		      // create odata handler and configure it with CsdlEdmProvider and Processor
+		      OData odata = OData.newInstance();
+		      ServiceMetadata edm = odata.createServiceMetadata(new OppMngmtEdmProvider(), new ArrayList<EdmxReference>());
+		      ODataHttpHandler handler = odata.createHandler(edm);
+		      handler.register(new OppMngmtCollectionProcessor());
+		      handler.register(new OppMngmtEntityProcessor());
+
+		      // let the handler do the work
+		      handler.process(request, response);
+		    } catch (RuntimeException e) {
+		    	throw new ServletException(e);
+		    }
+	}
+
+`
