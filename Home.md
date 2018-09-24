@@ -68,3 +68,20 @@ protected void service(HttpServletRequest request, HttpServletResponse response)
 
 }
 ```
+
+The line
+
+```
+ServiceMetadata edm = odata.createServiceMetadata(new OppMngmtEdmProvider(), new ArrayList<EdmxReference>());
+```
+
+Create the service and the metadata response
+
+the lines
+
+```
+handler.register(new OppMngmtCollectionProcessor());
+		      handler.register(new OppMngmtEntityProcessor());
+```
+
+Register the entity set (Collection Processor) and the entity repsonse. Nothing else in the servlet need to do.
