@@ -81,7 +81,7 @@ the lines
 
 ```
 handler.register(new OppMngmtCollectionProcessor());
-		      handler.register(new OppMngmtEntityProcessor());
+handler.register(new OppMngmtEntityProcessor());
 ```
 
 Register the entity set (Collection Processor) and the entity response. Nothing else in the servlet need to do.
