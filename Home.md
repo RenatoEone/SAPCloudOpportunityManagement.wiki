@@ -47,7 +47,8 @@ CollectionProcessor and EntityProcessor classes use EntityCRUD classes to get or
 
 Servlet impletantation is very simple and most of the code shuold be taken for granted. Only the method **service** is implementend in the servlet
 
-`
+
+```
 protected void service(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {
 		
 		 try {
@@ -65,4 +66,5 @@ protected void service(HttpServletRequest request, HttpServletResponse response)
 		    }
 	}
 
-`
+}
+```
