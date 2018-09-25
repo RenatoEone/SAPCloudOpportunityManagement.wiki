@@ -22,7 +22,7 @@ DB schema is made up by three tables: the customer master data table **Customer*
 
 ![](https://github.com/RenatoEone/UMLDiagrams/blob/master/uml_scp_opportunity_management/db_scp_opp_mngmt.PNG)
 
-## 3 - Software Architecture
+## 3 - Software Architecture: overview
 
 Software Architecture is made up of two principal component: JPA  and Apache Olingo.
 
