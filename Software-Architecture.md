@@ -21,6 +21,12 @@ public Entity getEntity(List<UriParameter> keyPredicates)
 ```
 
 This method return a single row of a table, in keyPredicates there is the key to access to the single element of a table.
+In the case of a Csutomer Opportunity we need to retrive informations form two table: CustomerOpportunity and a Opportunity that contains the opportunity type text because in this case the Odata Enity CustomerOpportunity contains data from both the tables
+
+```
+customerOpportunity = em.find(CustomerOpportunity.class, Long.parseLong(key.getText()));
+opportunity         = em.find(Opportunity.class, Long.parseLong(customerOpportunity.getOppID()));
+```
 
 ```
 public long createEntity(String custID, String oppID, String date, String status, String estimatedValue)
@@ -35,7 +41,7 @@ long maxId = (Long)q.getSingleResult();
 maxId+=1;
 ```
 
-Aftewards we can save the new row using the org.persistence.CustomerOpportunity.class.
+Aftewards we can save the new row using JPA. 
 
 ```
 CustomerOpportunity co = new CustomerOpportunity();
@@ -50,3 +56,10 @@ em.persist(co);
 em.getTransaction().commit();
 ```
 
+The last method implemented only in CustomerOpportunity is updateEntity
+
+```
+public void updateEntity(List<UriParameter> keyPredicates, Entity requestEntity)
+```
+
+This method take two parameters: keyPredicate which is the key of the record we want to modify and requestEntity which are the new values of the row.
