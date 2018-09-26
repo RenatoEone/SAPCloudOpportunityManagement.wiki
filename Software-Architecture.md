@@ -66,4 +66,29 @@ The last method implemented only in CustomerOpportunity is updateEntity
 public void updateEntity(List<UriParameter> keyPredicates, Entity requestEntity)
 ```
 
-This method take two parameters: keyPredicate which is the key of the record we want to modify and requestEntity which are the new values of the row. The method finds the row to modify first and afterwards updates attributes _status_ and _estimatedValue_.
+This method take two parameters: keyPredicate which is the key of the record we want to modify and requestEntity which are the new values of the row. The method finds the row to modify first and afterwards updates the attributes _status_ and _estimatedValue_.
+
+```
+for(UriParameter key: keyPredicates) {
+			if(key.getName().equals("id")){
+				custumerOpportunity = em.find(CustomerOpportunity.class, Long.parseLong(key.getText()));
+			}
+			
+		}
+		
+		List<Property> entityPropertiesList= requestEntity.getProperties();
+		
+		for (Property p: entityPropertiesList) {
+			if (p.getName().toString().equals("status")) {
+				status = p.getValue().toString(); 
+			} else if (p.getName().toString().equals("estimatedValue")){
+				estimatedValue = p.getValue().toString();
+			}
+		}
+		
+		custumerOpportunity.setStatus(status);
+		custumerOpportunity.setEstimatedValue(estimatedValue);
+		
+		em.getTransaction().commit();
+		em.close();
+```
