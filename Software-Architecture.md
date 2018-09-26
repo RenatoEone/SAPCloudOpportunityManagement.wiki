@@ -66,4 +66,4 @@ The last method implemented only in CustomerOpportunity is updateEntity
 public void updateEntity(List<UriParameter> keyPredicates, Entity requestEntity)
 ```
 
-This method take two parameters: keyPredicate which is the key of the record we want to modify and requestEntity which are the new values of the row. The method get the row to modify, get only the opportunity attributes _status_ and _estimatedValue_ and update them.
+This method take two parameters: keyPredicate which is the key of the record we want to modify and requestEntity which are the new values of the row. The method finds the row to modify first and afterwards updates attributes _status_ and _estimatedValue_.
