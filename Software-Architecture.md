@@ -28,7 +28,7 @@ customerOpportunity = em.find(CustomerOpportunity.class, Long.parseLong(key.getT
 opportunity         = em.find(Opportunity.class, Long.parseLong(customerOpportunity.getOppID()));
 ```
 
-The method _find_ in the code return a row from a table of type CustomerOpportunity.class using _key.getText()_ as key.
+The method _find_ in the code return a row from a table of type CustomerOpportunity.class using _key.getText()_ as key (see JPA documentation for more informations)
 
 Others methods:
 
@@ -66,4 +66,4 @@ The last method implemented only in CustomerOpportunity is updateEntity
 public void updateEntity(List<UriParameter> keyPredicates, Entity requestEntity)
 ```
 
-This method take two parameters: keyPredicate which is the key of the record we want to modify and requestEntity which are the new values of the row.
+This method take two parameters: keyPredicate which is the key of the record we want to modify and requestEntity which are the new values of the row. The method get the row to modify, get only the opportunity attributes _status_ and _estimatedValue_ and update them.
