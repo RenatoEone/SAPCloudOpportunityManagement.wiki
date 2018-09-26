@@ -31,6 +31,22 @@ In order to create a new entry in the DB first of all we need to get the maximun
 
 ```
 Query q = em.createQuery("SELECT max(co.id) FROM CustomerOpportunity co", CustomerOpportunity.class);
-		long maxId = (Long)q.getSingleResult();
-		maxId+=1;
+long maxId = (Long)q.getSingleResult();
+maxId+=1;
 ```
+
+Aftewards we can save the new row using the org.persist.CustomerOpportunity.class.
+
+```
+CustomerOpportunity co = new CustomerOpportunity();
+co.setId(maxId);
+co.setCustID(custID);
+co.setOppID(oppID);
+co.setDate(date);
+co.setStatus(status);
+co.setEstimatedValue(estimatedValue);
+		
+em.persist(co);
+em.getTransaction().commit();
+```
+
