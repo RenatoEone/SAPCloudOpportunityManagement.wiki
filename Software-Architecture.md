@@ -35,7 +35,7 @@ long maxId = (Long)q.getSingleResult();
 maxId+=1;
 ```
 
-Aftewards we can save the new row using the org.persist.CustomerOpportunity.class.
+Aftewards we can save the new row using the org.persistence.CustomerOpportunity.class.
 
 ```
 CustomerOpportunity co = new CustomerOpportunity();
