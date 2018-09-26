@@ -92,3 +92,5 @@ for(UriParameter key: keyPredicates) {
 		em.getTransaction().commit();
 		em.close();
 ```
+
+**com.eone.services**
