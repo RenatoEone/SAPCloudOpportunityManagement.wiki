@@ -6,6 +6,8 @@ In the Service Implementation Packeges there are all the classes the application
 
 ![](https://github.com/RenatoEone/UMLDiagrams/blob/master/uml_scp_opportunity_management/class_diagram_service_impl_scp_opp_mngmt.PNG)
 
+**come.eone.CRUD**
+
 The package com.eone.CRUD contains all DB operation for each DB table and ech class may contains all of the following methods or part of them:
 
 ```
