@@ -21,12 +21,16 @@ public Entity getEntity(List<UriParameter> keyPredicates)
 ```
 
 This method return a single row of a table, in keyPredicates there is the key to access to the single element of a table.
-In the case of a Csutomer Opportunity we need to retrive informations form two table: CustomerOpportunity and a Opportunity that contains the opportunity type text because in this case the Odata Enity CustomerOpportunity contains data from both the tables
+In the case of a Customer Opportunity we need to retrive informations from two table: CustomerOpportunity and  Opportunity that contains the opportunity type text, because in this case the Odata Enity CustomerOpportunity contains data from both the tables
 
 ```
 customerOpportunity = em.find(CustomerOpportunity.class, Long.parseLong(key.getText()));
 opportunity         = em.find(Opportunity.class, Long.parseLong(customerOpportunity.getOppID()));
 ```
+
+The method _find_ in the code return a row from a table of type CustomerOpportunity.class using _key.getText()_ as key.
+
+Others methods:
 
 ```
 public long createEntity(String custID, String oppID, String date, String status, String estimatedValue)
