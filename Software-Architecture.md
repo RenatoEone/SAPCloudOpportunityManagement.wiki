@@ -98,4 +98,6 @@ for(UriParameter key: keyPredicates) {
 This package contains the classes to implement the OData web service.
 
 _OppMngmtEdmProvider_
-This class extend _the abstract Olingo class CsdlAbstractEdmProvider_ 
+
+This class extend _the abstract Olingo class CsdlAbstractEdmProvider_ and return the web service schema is registretred in the servlet (see Servlet implementation in [Application Overview](https://github.com/RenatoEone/SAPCloudOpportunityManagement/wiki/SAP-Cloud-Opportunity-Management-Java-Application) and is called everytime the client ask for $metadata informations.
+
