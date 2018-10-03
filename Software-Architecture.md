@@ -8,7 +8,7 @@ In the Service Implementation Packeges there are all the classes the application
 
 **com.eone.CRUD**
 
-The package com.eone.CRUD contains all DB operation for each DB table and ech class may contains all of the following methods or part of them:
+The package com.eone.CRUD contains all DB operations for each DB table and each class may contains all of the following methods or part of them:
 
 ```
 public List<Entity> getEntyties() 
@@ -94,3 +94,5 @@ for(UriParameter key: keyPredicates) {
 ```
 
 **com.eone.services**
+
+This package contains the classes to implement the OData web service.
