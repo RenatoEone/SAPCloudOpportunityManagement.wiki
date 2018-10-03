@@ -96,3 +96,6 @@ for(UriParameter key: keyPredicates) {
 **com.eone.services**
 
 This package contains the classes to implement the OData web service.
+
+_OppMngmtEdmProvider_
+This class extend _the abstract Olingo class CsdlAbstractEdmProvider_ 
