@@ -99,5 +99,14 @@ This package contains the classes to implement the OData web service.
 
 _OppMngmtEdmProvider_
 
-This class extend _the abstract Olingo class CsdlAbstractEdmProvider_ and return the web service schema is registretred in the servlet (see Servlet implementation in [SAP Cloud Opportunity Management Java Application](https://github.com/RenatoEone/SAPCloudOpportunityManagement/wiki/SAP-Cloud-Opportunity-Management-Java-Application)) and is called everytime the client ask for $metadata informations.
+This class extend _the abstract Olingo class CsdlAbstractEdmProvider, it returns the web service schema and is called everytime the client ask for $metadata informations.
+
+_OppMngmtCollectionProcessor_
+
+This class implements the Olingo interface EntityCollectionProcessor and his method _public void readEntityCollection_ is called each time the client ask for a GET request for the all entities of a collection.
+This method retrieve data from DB using the private method _getData_ (which is not part of the interface implementation)
+
+```
+EntityCollection entitySet = getData(edmEntitySet);
+```
 
