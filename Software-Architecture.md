@@ -103,7 +103,7 @@ This class extend _the abstract Olingo class CsdlAbstractEdmProvider, it returns
 
 _OppMngmtCollectionProcessor_
 
-This class implements the Olingo interface EntityCollectionProcessor and his method _public void readEntityCollection_ is called each time the client ask for a GET request for the all entities of a collection.
+This class implements the Olingo interface EntityCollectionProcessor and his method _readEntityCollection_ is called each time the client ask for a GET request for the all entities of a collection.
 This method retrieve data from DB using the private method _getData_ (which is not part of the interface implementation)
 
 ```
