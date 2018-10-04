@@ -110,3 +110,34 @@ This method retrieve data from DB using the private method _getData_ (which is n
 EntityCollection entitySet = getData(edmEntitySet);
 ```
 
+The method _getData(EdmEntitySet edmEntitySet)_ select the proper CRUD class depending on the collection in the URI (i.e. Customer, Opportinities, CustomerOpportunities.
+
+```
+private EntityCollection getData(EdmEntitySet edmEntitySet) {
+		
+		switch (edmEntitySet.getName()) {
+		case OppMngmtEdmProvider.ES_CUSTOMERS_NAME:
+			EntityCollection customersCollection = new EntityCollection();
+			CustomerCRUD cCRUD = new CustomerCRUD();
+		    List<Entity> customerList = customersCollection.getEntities();
+		    customerList.addAll(cCRUD.getEntyties());
+		    return customersCollection;
+		case OppMngmtEdmProvider.ES_CUSTOPTS_NAME:
+			EntityCollection customersOptsCollection = new EntityCollection();
+			CustomerOpportunityCRUD coCRUD = new CustomerOpportunityCRUD();
+		    List<Entity> customerOptsList = customersOptsCollection.getEntities();
+		    customerOptsList.addAll(coCRUD.getEntyties());
+		    return customersOptsCollection;
+		case OppMngmtEdmProvider.ES_OPPORTUNITIES_NAME:
+			EntityCollection opportunitiesCollection = new EntityCollection();
+			OpportunityCRUD opCRUD = new OpportunityCRUD();
+		    List<Entity> opportunityList = opportunitiesCollection.getEntities();
+		    opportunityList.addAll(opCRUD.getEntyties());
+		    return opportunitiesCollection;
+		default:
+			return null;
+		}
+				
+	}
+```
+
