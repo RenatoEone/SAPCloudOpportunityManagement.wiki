@@ -143,3 +143,17 @@ private EntityCollection getData(EdmEntitySet edmEntitySet) {
 
 _OppMngmtEntityProcessor_
 
+this class implements the Olingo interface EntityProcessor. This class have five methods in order to create, delete, update and delete a single entity.
+
+```
+public void init(OData arg0, ServiceMetadata arg1)
+```
+
+The method initialize Odata data and the service metadata. This informations will be used in the others methods
+
+```
+public void createEntity(ODataRequest arg0, ODataResponse arg1, UriInfo arg2, ContentType requestFormat,
+			ContentType responseFormat) throws ODataApplicationException, ODataLibraryException
+```
+
+This method is called each time a POST request is sent to the web service. The data is prepared and the private method __ putData(EdmEntitySet edmEntitySet, Entity requestEntity)__ is called in order to store data into the db. This is a custom method end is not part of the interface implementation. This method has been created only to keep the code easy to maintain. Once the __putData__ method completed the __createEntity__ prepare the web service response data.
