@@ -156,11 +156,26 @@ public void createEntity(ODataRequest arg0, ODataResponse arg1, UriInfo arg2, Co
 			ContentType responseFormat) throws ODataApplicationException, ODataLibraryException
 ```
 
-This method is called each time a POST request is sent to the web service. The data is prepared and the private method _ putData(EdmEntitySet edmEntitySet, Entity requestEntity)_ is called in order to store data into the db. This is a custom method end is not part of the interface implementation. This method has been created only to keep the code easy to maintain. Once the _putData_ method completed the _createEntity_ method prepare the web service response data.
+This method is called each time a POST request is sent to the web service. The data is prepared and the private method _ putData(EdmEntitySet edmEntitySet, Entity requestEntity)_ is called in order to store data into the db.
+
+```
+// 2.2 do the creation in backend, which returns the newly created entity
+		Entity createdEntity = putData(edmEntitySet, requestEntity);
+```
+
+This is a custom method end is not part of the interface implementation. This method has been created only to keep the code easy to maintain. Once the _putData_ method completed the _createEntity_ method prepare the web service response data.
 
 ```
 public void readEntity(ODataRequest arg0, ODataResponse arg1, UriInfo arg2, ContentType arg3)
 			throws ODataApplicationException, ODataLibraryException
 ```
 
-This method is called each time a GET request is sent to the web service. The data is prepared and the private method _ getData(edmEntitySet, keyPredicates)_ is called in order to retrieve data fromthe db. This is a custom method end is not part of the interface implementation. This method has been created only to keep the code easy to maintain. Once the _getDatamethod_ completed the _readEntity_ method prepare the web service response data.
+This method is called each time a GET request is sent to the web service. The data is prepared and the private method _ getData(edmEntitySet, keyPredicates)_ is called in order to retrieve data fromthe db.
+
+```
+// 2. retrieve the data from backend
+		List<UriParameter> keyPredicates = uriResourceEntitySet.getKeyPredicates();
+		Entity entity = this.getData(edmEntitySet, keyPredicates);
+```
+
+This is a custom method end is not part of the interface implementation. This method has been created only to keep the code easy to maintain. Once the _getDatamethod_ completed the _readEntity_ method prepare the web service response data.
