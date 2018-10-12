@@ -197,3 +197,59 @@ This method is called each time an UPDATE request is sent to the web service. Th
 ```
 
 This is a custom method end is not part of the interface implementation. This method has been created only to keep the code easy to maintain.
+
+The others methods (_puData, getData, updateData_) use the CRUDs class in order to access the db.
+
+```
+private void updateData(EdmEntitySet edmEntitySet, List<UriParameter> keyPredicates, Entity requestEntity,
+			HttpMethod httpMethod) {
+		
+		if(httpMethod.toString().equals(httpMethod.PUT.toString())) {
+			
+			switch (edmEntitySet.getName()) {
+			case OppMngmtEdmProvider.ES_CUSTOPTS_NAME:
+				CustomerOpportunityCRUD coCRUD = new CustomerOpportunityCRUD();
+				coCRUD.updateEntity(keyPredicates,requestEntity);
+			}
+			
+		}
+		
+		
+	}
+
+	private Entity getData(EdmEntitySet edmEntitySet, List<UriParameter> keyPredicates) {
+
+		switch (edmEntitySet.getName()) {
+		case OppMngmtEdmProvider.ES_CUSTOMERS_NAME:
+			CustomerCRUD cCRUD = new CustomerCRUD();
+			return cCRUD.getEntity(keyPredicates);
+		case OppMngmtEdmProvider.ES_CUSTOPTS_NAME:
+			CustomerOpportunityCRUD coCRUD = new CustomerOpportunityCRUD();
+			return coCRUD.getEntity(keyPredicates);
+		default:
+			return null;
+		}
+
+	}
+
+	private Entity putData(EdmEntitySet edmEntitySet, Entity requestEntity) {
+		
+		long CustOppId=0;
+		
+		switch (edmEntitySet.getName()) {
+		case OppMngmtEdmProvider.ES_CUSTOPTS_NAME:
+			CustomerOpportunityCRUD coCRUD = new CustomerOpportunityCRUD();
+			CustOppId = coCRUD.createEntity(requestEntity.getProperty("custID").getValue().toString(), 
+					                    requestEntity.getProperty("oppID").getValue().toString(), 
+					                    requestEntity.getProperty("date").getValue().toString(), 
+					                    requestEntity.getProperty("status").getValue().toString(),
+					                    requestEntity.getProperty("estimatedValue").getValue().toString());
+			requestEntity.getProperty("id").setValue(ValueType.PRIMITIVE, CustOppId);
+			return (CustOppId!=0)? requestEntity:null;
+		default:
+			return null;
+		}
+
+	}
+```
+Each method work for every Entity Set of the web service so, in order to decide which CRUD class to use, this methods access the entity set name in the URL request using the methods _edmEntitySet.getName()_
