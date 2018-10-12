@@ -253,3 +253,12 @@ private void updateData(EdmEntitySet edmEntitySet, List<UriParameter> keyPredica
 	}
 ```
 Each method work for every Entity Set of the web service so, in order to decide which CRUD class to use, this methods access the entity set name in the URL request using the method _edmEntitySet.getName()_
+
+
+**com.eone.web**
+
+This package contain the serlvet implementation of the web service.
+
+_OppMngmtServlet_
+
+This class is illustrated in [SAP Cloud Opportunity Management Java Application](https://github.com/RenatoEone/SAPCloudOpportunityManagement/wiki/SAP-Cloud-Opportunity-Management-Java-Application)
