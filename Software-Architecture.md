@@ -252,4 +252,4 @@ private void updateData(EdmEntitySet edmEntitySet, List<UriParameter> keyPredica
 
 	}
 ```
-Each method work for every Entity Set of the web service so, in order to decide which CRUD class to use, this methods access the entity set name in the URL request using the methods _edmEntitySet.getName()_
+Each method work for every Entity Set of the web service so, in order to decide which CRUD class to use, this methods access the entity set name in the URL request using the method _edmEntitySet.getName()_
