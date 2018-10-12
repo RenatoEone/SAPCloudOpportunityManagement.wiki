@@ -170,7 +170,7 @@ public void readEntity(ODataRequest arg0, ODataResponse arg1, UriInfo arg2, Cont
 			throws ODataApplicationException, ODataLibraryException
 ```
 
-This method is called each time a GET request is sent to the web service. The data is prepared and the private method _ getData(edmEntitySet, keyPredicates)_ is called in order to retrieve data fromthe db.
+This method is called each time a GET request is sent to the web service. The data is prepared and the private method _ getData(edmEntitySet, keyPredicates)_ is called in order to retrieve data from the db.
 
 ```
 // 2. retrieve the data from backend
@@ -179,3 +179,21 @@ This method is called each time a GET request is sent to the web service. The da
 ```
 
 This is a custom method end is not part of the interface implementation. This method has been created only to keep the code easy to maintain. Once the _getDatamethod_ completed the _readEntity_ method prepare the web service response data.
+
+```
+public void updateEntity(ODataRequest request, ODataResponse response, UriInfo uriInfo, ContentType requestFormat, ContentType responseFormat)
+			throws ODataApplicationException, ODataLibraryException
+```
+
+This method is called each time an UPDATE request is sent to the web service. The data is prepared and the private method _updateData(EdmEntitySet edmEntitySet, List<UriParameter> keyPredicates, Entity requestEntity, HttpMethod httpMethod)_ is called in order to update data into the db.
+
+```
+// 2.2 do the modification in backend
+		  List<UriParameter> keyPredicates = uriResourceEntitySet.getKeyPredicates();
+		  // Note that this updateEntity()-method is invoked for both PUT or PATCH operations
+		  HttpMethod httpMethod = request.getMethod();
+		  
+		  updateData(edmEntitySet, keyPredicates, requestEntity, httpMethod);
+```
+
+This is a custom method end is not part of the interface implementation. This method has been created only to keep the code easy to maintain.
