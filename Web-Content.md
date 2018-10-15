@@ -120,3 +120,7 @@ The tag **auth-method** specifies that, for some URL, it is required to logon to
 For instance, the URL /OppMngmt/*, for the methods PUT, POST, DELETE, GET, is linked to the role SalesRep. In SCP a user must have associated a role with this name in order to get access to this URL.
 
 Wihtout these authorizations the URLs would be public and anyone could access to them without logon to SCP.
+
+##2 - index.html##
+
+This html page contains the links to the servlets to load demo data into the Data Base
