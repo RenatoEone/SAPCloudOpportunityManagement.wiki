@@ -18,7 +18,7 @@ This file is the Web Application Deployment Descriptor and defines some settings
 	<welcome-file>default.jsp</welcome-file>
 </welcome-file-list>
 ```
-When the user type the URL  without specifing any file the welcome files list indicates to the server which files run first. In our case the file will be index.html. This html files contains the link to the servlet applications that load demo data into the data base.
+When the user type the URL  without specifing any file the welcome files list indicates to the server which files run first. In our case the file will be index.html. This html files contains the link to the servlet applications that load demo data into the data base. See Demo data Loaders for more details.
 
 **Resource reference**
 
@@ -28,4 +28,6 @@ When the user type the URL  without specifing any file the welcome files list in
 	<res-type>javax.sql.DataSource</res-type>
 </resource-ref>
 ```
+
+The reosurce-ref define the data base used by the application. In our case the data base is the Default Data Base that is set in the application customizing in the SAP Cloud Platform. See SCP settings for more details.
 
