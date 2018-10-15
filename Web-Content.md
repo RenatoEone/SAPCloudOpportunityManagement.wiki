@@ -121,6 +121,6 @@ For instance, the URL /OppMngmt/*, for the methods PUT, POST, DELETE, GET, is li
 
 Wihtout these authorizations the URLs would be public and anyone could access to them without logon to SCP.
 
-##2 - index.html##
+## 2 - index.html ##
 
 This html page contains the links to the servlets to load demo data into the Data Base
