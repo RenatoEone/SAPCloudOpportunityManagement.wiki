@@ -78,3 +78,40 @@ The **reosurce-ref** defines the data base used by the application. In our case 
 
 The **servlet**' and **servlet-mapping** define which servlet must be run when a specific URL is called. For each servlet is defined the servlet class to run and his URL.
 Most of the servlets define in the web.xml are part of data loaders except for the OppMngmtServlet which is the servlet that implements the odata service. For this servlet the **url-pattern** ends with /* because parameters and collections of a odata web service are part of the same URL.
+
+**Authorizations**
+
+```
+        <login-config>
+		<auth-method>FORM</auth-method>
+	</login-config>
+	<security-constraint>
+		<web-resource-collection>
+			<web-resource-name>Protected Area</web-resource-name>
+			<url-pattern>/OppMngmt/*</url-pattern>
+			<http-method>PUT</http-method>
+			<http-method>DELETE</http-method>
+			<http-method>GET</http-method>
+			<http-method>POST</http-method>
+		</web-resource-collection>
+		<auth-constraint>
+			<role-name>SalesRep</role-name>
+		</auth-constraint>
+	</security-constraint>
+	<security-constraint>
+		<web-resource-collection>
+			<web-resource-name>Reserved Area</web-resource-name>
+			<url-pattern>/index.html</url-pattern>
+			<url-pattern>/CustLoad</url-pattern>
+			<url-pattern>/OppLoad</url-pattern>
+			<url-pattern>/CustOptLoad</url-pattern>
+			<http-method>PUT</http-method>
+			<http-method>DELETE</http-method>
+			<http-method>GET</http-method>
+			<http-method>POST</http-method>
+		</web-resource-collection>
+		<auth-constraint>
+			<role-name>Admin</role-name>
+		</auth-constraint>
+	</security-constraint>
+```
