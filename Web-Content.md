@@ -31,3 +31,47 @@ When the user type the URL  without specifing any file the welcome files list in
 
 The reosurce-ref define the data base used by the application. In our case the data base is the Default Data Base that is set in the application customizing in the SAP Cloud Platform. See SCP settings for more details.
 
+**Servelts**
+
+```
+        <servlet>
+		<description></description>
+		<display-name>CustomersLoader</display-name>
+		<servlet-name>CustomersLoader</servlet-name>
+		<servlet-class>com.eone.dataload.CustomersLoader</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>CustomersLoader</servlet-name>
+		<url-pattern>/CustLoad</url-pattern>
+	</servlet-mapping>
+	<servlet>
+		<description></description>
+		<display-name>OpportunityTextLoader</display-name>
+		<servlet-name>OpportunityTextLoader</servlet-name>
+		<servlet-class>com.eone.dataload.OpportunityTextLoader</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>OpportunityTextLoader</servlet-name>
+		<url-pattern>/OppLoad</url-pattern>
+	</servlet-mapping>
+	<servlet>
+		<description></description>
+		<display-name>CustomersOpportunityLoader</display-name>
+		<servlet-name>CustomersOpportunityLoader</servlet-name>
+		<servlet-class>com.eone.dataload.CustomersOpportunityLoader</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>CustomersOpportunityLoader</servlet-name>
+		<url-pattern>/CustOptLoad</url-pattern>
+	</servlet-mapping>
+	<servlet>
+		<description></description>
+		<display-name>OppMngmtServlet</display-name>
+		<servlet-name>OppMngmtServlet</servlet-name>
+		<servlet-class>com.eone.web.OppMngmtServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>OppMngmtServlet</servlet-name>
+		<url-pattern>/OppMngmt/*</url-pattern>
+	</servlet-mapping>
+````
