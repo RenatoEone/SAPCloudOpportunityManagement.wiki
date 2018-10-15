@@ -76,5 +76,5 @@ The <reosurce-ref> defines the data base used by the application. In our case th
 	</servlet-mapping>
 ````
 
-The <servlet> and <servlet-mapping> define which servlet must be run when a specific URL is called. For each servlet is defined the servlet class to run and his URL.
-Most of the servlets define in the web.xml are part of data loaders except for the OppMngmtServlet which is the servlet that implements the odata service. For this servlet the <url-pattern> ends with /* because parameters and collections of a odata web service are part of the same URL.
+The '<servlet>' and '<servlet-mapping>' define which servlet must be run when a specific URL is called. For each servlet is defined the servlet class to run and his URL.
+Most of the servlets define in the web.xml are part of data loaders except for the OppMngmtServlet which is the servlet that implements the odata service. For this servlet the '<url-pattern>' ends with /* because parameters and collections of a odata web service are part of the same URL.
