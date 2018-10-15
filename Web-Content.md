@@ -116,5 +116,5 @@ Most of the servlets define in the web.xml are part of data loaders except for t
 	</security-constraint>
 ```
 
-The tag **auth-method** specifies that, for some URL, it is required to logon to SCP in order to get them and each **security-constraint** specifies a group of one or more of these URL and links them to a role.
-For instance the URL ** /OppMngmt/* **
+The tag **auth-method** specifies that, for some URL, it is required to logon to SCP in order to get access to them and each **security-constraint** specifies a group of one or more of these URL and links them to a role.
+For instance, the URL /OppMngmt/*, for the methods PUT, POST, DELETE, GET, is linked to the role SalesRep. In SCP a user must have associated a role with this name in order to get access to this URL.
