@@ -11,3 +11,5 @@
 [03 - Web Content](https://github.com/RenatoEone/SAPCloudOpportunityManagement/wiki/03---Web-Content)
 
 [04 - SAP Cloud Configuration](https://github.com/RenatoEone/SAPCloudOpportunityManagement/wiki/04---SAP-Cloud-Configuration)
+
+[05 - Demo Data Loader](https://github.com/RenatoEone/SAPCloudOpportunityManagement/wiki/05---Demo-Data-Loader)
