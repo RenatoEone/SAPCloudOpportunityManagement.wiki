@@ -29,7 +29,7 @@ When the user type the URL  without specifing any file the welcome files list in
 </resource-ref>
 ```
 
-The **reosurce-ref** defines the data base used by the application. In our case the data base is the Default Data Base that is set in the application customizing in the SAP Cloud Platform. See SCP settings for more details.
+The **reosurce-ref** defines the data base used by the application. In our case the data base is the Default Data Base that is set in the application customizing in the SAP Cloud Platform. [See SCP settings for more details](https://github.com/RenatoEone/SAPCloudOpportunityManagement/wiki/04---SAP-Cloud-Configuration).
 
 **Servelts**
 
