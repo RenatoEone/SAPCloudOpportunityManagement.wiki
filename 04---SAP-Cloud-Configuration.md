@@ -10,4 +10,4 @@ If you do not have a data base in SCP already created, yuo need to create it fir
 
 ## Roles ##
 
-In SCP click on the Java application you have deployed. In left menu click on **Roles**. Click on **New Role** button inorder to create e new role. You need to create two roles the same you are put in the **role-name** tags in the web.xml file: SalesRep and Admin. 
+In SCP click on the Java application you have deployed. In left menu click on **Roles**. Click on **New Role** button inorder to create e new role. You need to create two roles the same you have put in the **role-name** tags in the web.xml file: SalesRep and Admin. 
