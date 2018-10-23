@@ -254,6 +254,9 @@ private void updateData(EdmEntitySet edmEntitySet, List<UriParameter> keyPredica
 ```
 Each method work for every Entity Set of the web service so, in order to decide which CRUD class to use, this methods access the entity set name in the URL request using the method _edmEntitySet.getName()_
 
+_FilterExpressionVisitor_
+
+This class appliy filters to an entity collection. When requesting a list of entity from a web service, the standard behaviour is to return all entity of the collection. With the query option *$filter* in the URI is possible to set filters
 
 **com.eone.web**
 
