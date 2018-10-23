@@ -256,7 +256,7 @@ Each method work for every Entity Set of the web service so, in order to decide 
 
 _FilterExpressionVisitor_
 
-This class appliy filters to an entity collection. When requesting a list of entity from a web service, the standard behaviour is to return all entity of the collection. With the query option *$filter* in the URI is possible to set filters
+This class appliy filters to an entity collection. When requesting a list of an entity from a web service, the standard behaviour is to return all entity of the collection. With the query option *$filter* in the URI is possible to apply filters to the list. The web service has to manage this filters by their own. In the _readEntityCollection_ method of the _OppMngmtCollectionProcessor_ class after the reading all entity of the collection if filters exist will apply usinng the _FilterExpressionVisitor_ class.
 
 **com.eone.web**
 
